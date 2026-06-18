@@ -22,8 +22,8 @@ A responsive Netflix landing page clone built using HTML and CSS.
 ```
 Netflix-Clone/
 │
-├── index.html
-├── style.css
+├── netflix.html
+├── netflix.css
 ├── images/
 └── README.md
 ```
